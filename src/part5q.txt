@@ -521,3 +521,27 @@ I|인내심|사업 성공에는 오랜 시간이 걸려 인내심 있는 리더�
 K|give up|포기하다
 K|kept trying|계속 노력했다
 K|regular customers|단골손님
+# q43|교육|어린 학생 현장 학습 장소 ① 과학관|긍정적 사례
+Q|Which of the following places do you think would be the best for a field trip for young students? Why?|다음 중 어린 학생들의 현장 학습 장소로 가장 좋은 곳은 어디라고 생각하나요? 그 이유는 무엇인가요?
+I|과학관|어린 학생들이 과학을 재미있게 배워 오래 기억함|초등학교 때 과학관 현장 학습에서 친구들과 실험하고 진짜 공룡 뼈를 보고 과학이 가장 좋아하는 과목이 됨
+1|저는 과학관이 어린 학생들의 현장 학습 장소로 가장 좋다고 생각합니다.|I think / a science museum would be the best place / for a field trip / for young students.|저는 생각합니다 / 과학관이 가장 좋은 장소일 것이라고 / 현장 학습으로 / 어린 학생들을 위한
+2|왜냐하면 어린 학생들이 과학을 재미있게 배울 수 있기 때문입니다.|That's because / young students can learn science / in a fun way.|왜냐하면 ~이기 때문입니다 / 어린 학생들은 과학을 배울 수 있습니다 / 재미있는 방식으로
+3|그래서 배운 것을 오랫동안 기억할 수 있습니다.|So, / they can remember what they learned / for a long time.|그래서 / 그들은 배운 것을 기억할 수 있습니다 / 오랫동안
+4|초등학교 때 저는 과학관으로 현장 학습을 갔습니다.|When I was in elementary school, / I went on a field trip / to a science museum.|초등학교 때 / 저는 현장 학습을 갔습니다 / 과학관으로
+5|저는 친구들과 재미있는 실험을 많이 했습니다. 또한, 진짜 공룡 뼈도 봤습니다.|I did many fun experiments / with my friends. / Also, I saw / real dinosaur bones.|저는 재미있는 실험을 많이 했습니다 / 친구들과 / 또한, 저는 봤습니다 / 진짜 공룡 뼈를
+6|그 결과, 저는 과학에 관심이 생겼고 과학은 제가 가장 좋아하는 과목이 되었습니다.|As a result, / I became interested in science, / and it became my favorite subject.|그 결과 / 저는 과학에 관심이 생겼습니다 / 그리고 그것은 제가 가장 좋아하는 과목이 되었습니다
+K|field trip|현장 학습
+K|in a fun way|재미있는 방식으로
+K|favorite subject|가장 좋아하는 과목
+# q44|교육|고등학생 현장 학습 장소 ② 대기업|긍정적 사례
+Q|Which of the following places do you think would be the best for a field trip for high school students? Why?|다음 중 고등학생들의 현장 학습 장소로 가장 좋은 곳은 어디라고 생각하나요? 그 이유는 무엇인가요?
+I|대기업|고등학생은 앞으로의 직업을 생각해야 해 대기업 방문이 진로 선택에 도움이 됨|고등학교 때 대형 건설 회사를 방문해 엔지니어의 설명을 듣고 질문하며 건축에 관심이 생겨 건축을 전공하기로 함
+1|저는 대기업이 고등학생들의 현장 학습 장소로 가장 좋다고 생각합니다.|I think / a large company would be the best place / for a field trip / for high school students.|저는 생각합니다 / 대기업이 가장 좋은 장소일 것이라고 / 현장 학습으로 / 고등학생들을 위한
+2|왜냐하면 고등학생들은 앞으로의 직업에 대해 생각해야 하기 때문입니다.|That's because / high school students need to think / about their future jobs.|왜냐하면 ~이기 때문입니다 / 고등학생들은 생각해야 합니다 / 앞으로의 직업에 대해
+3|그래서 대기업을 방문하는 것은 진로를 정하는 데 도움이 됩니다.|So, / visiting a large company / can help them / choose their career.|그래서 / 대기업을 방문하는 것은 / 그들을 도울 수 있습니다 / 진로를 정하도록
+4|고등학교 때 저는 대형 건설 회사를 방문했습니다.|When I was in high school, / I visited / a large construction company.|고등학교 때 / 저는 방문했습니다 / 대형 건설 회사를
+5|한 엔지니어가 큰 건물을 어떻게 짓는지 설명해 주었습니다. 또한, 우리는 그에게 질문을 많이 했습니다.|An engineer explained / how they build big buildings. / Also, we asked him / many questions.|한 엔지니어가 설명했습니다 / 그들이 큰 건물을 어떻게 짓는지 / 또한, 우리는 그에게 물었습니다 / 많은 질문을
+6|그 결과, 저는 건축에 관심이 생겼고 건축을 전공하기로 결심했습니다.|As a result, / I became interested in architecture, / and I decided to major in it.|그 결과 / 저는 건축에 관심이 생겼습니다 / 그리고 그것을 전공하기로 결심했습니다
+K|future jobs|앞으로의 직업
+K|choose their career|진로를 정하다
+K|decided to major in|~을 전공하기로 결심했다
