@@ -476,3 +476,48 @@ I|유머 감각|재미있는 사람은 다른 사람을 편하게 해 줘 대화
 K|a sense of humor|유머 감각
 K|make others feel comfortable|다른 사람들을 편하게 해 주다
 K|start a conversation|대화를 시작하다
+# q40|직장 생활|리더의 성공에 가장 중요한 것 ① 책임감|긍정적 사례
+Q|Which of the following is the most important for a business leader's success? Why?|다음 중 비즈니스 리더의 성공에 가장 중요한 것은 무엇인가요? 그 이유는 무엇인가요?
+O|Responsibility|책임감
+O|Decisiveness|결단력
+O|Patience|인내심
+I|책임감|책임감 있는 리더는 약속을 지켜 직원들이 믿고 열심히 일함|식당 아르바이트 때 큰 주문이 잘못됐는데 매니저가 책임지고 우리를 탓하지 않아 모두 더 믿게 되고 팀워크가 좋아짐
+1|저는 책임감이 비즈니스 리더의 성공에 가장 중요하다고 생각합니다.|I think / responsibility is the most important / for a business leader's success.|저는 생각합니다 / 책임감이 가장 중요하다고 / 비즈니스 리더의 성공에
+2|왜냐하면 책임감 있는 리더는 직원들과의 약속을 지키기 때문입니다.|That's because / a responsible leader / keeps promises to employees.|왜냐하면 ~이기 때문입니다 / 책임감 있는 리더는 / 직원들과의 약속을 지킵니다
+3|그래서 직원들은 리더를 믿고 열심히 일할 수 있습니다.|So, / employees can trust the leader / and work hard.|그래서 / 직원들은 리더를 믿을 수 있습니다 / 그리고 열심히 일할 수 있습니다
+4|작년에 저는 식당에서 아르바이트를 했습니다.|Last year, / I worked part-time / at a restaurant.|작년에 / 저는 아르바이트를 했습니다 / 식당에서
+5|어느 날 큰 주문이 잘못됐습니다. 하지만 매니저가 책임을 지고 우리를 탓하지 않았습니다.|One day, / a big order went wrong. / But the manager took responsibility / and didn't blame us.|어느 날 / 큰 주문이 잘못됐습니다 / 하지만 매니저가 책임을 졌습니다 / 그리고 우리를 탓하지 않았습니다
+6|그 결과, 모든 직원이 그를 더 믿게 되었고 팀워크도 좋아졌습니다.|As a result, / all the workers trusted him more, / and our teamwork got better.|그 결과 / 모든 직원이 그를 더 믿게 되었습니다 / 그리고 우리 팀워크가 좋아졌습니다
+K|keep promises|약속을 지키다
+K|take responsibility|책임을 지다
+K|blame|탓하다
+# q41|직장 생활|리더의 성공에 가장 중요한 것 ② 결단력|긍정적 사례
+Q|Which of the following is the most important for a business leader's success? Why?|다음 중 비즈니스 리더의 성공에 가장 중요한 것은 무엇인가요? 그 이유는 무엇인가요?
+O|Responsibility|책임감
+O|Decisiveness|결단력
+O|Patience|인내심
+I|결단력|리더는 여러 상황에서 빨리 결정해야 해 시간을 아끼고 문제를 빨리 해결함|대학 팀 프로젝트 때 의견이 많았는데 팀장이 가장 좋은 것을 빨리 골라 제때 끝내고 좋은 성적을 받음
+1|저는 결단력이 비즈니스 리더의 성공에 가장 중요하다고 생각합니다.|I think / decisiveness is the most important / for a business leader's success.|저는 생각합니다 / 결단력이 가장 중요하다고 / 비즈니스 리더의 성공에
+2|왜냐하면 리더는 여러 상황에서 빠르게 결정을 내려야 하기 때문입니다.|That's because / a leader has to make quick decisions / in many situations.|왜냐하면 ~이기 때문입니다 / 리더는 빠르게 결정을 내려야 합니다 / 여러 상황에서
+3|그래서 회사는 시간을 낭비하지 않고 문제를 빨리 해결할 수 있습니다.|So, / the company doesn't waste time / and can solve problems quickly.|그래서 / 회사는 시간을 낭비하지 않습니다 / 그리고 문제를 빨리 해결할 수 있습니다
+4|대학에서 팀 프로젝트를 할 때 우리 팀장은 결단력이 아주 강했습니다.|When I did a team project in college, / our team leader / was very decisive.|대학에서 팀 프로젝트를 할 때 / 우리 팀장은 / 결단력이 아주 강했습니다
+5|우리는 서로 다른 아이디어가 많았습니다. 하지만 그녀가 가장 좋은 것을 빨리 골랐습니다.|We had many different ideas. / But she quickly chose / the best one.|우리는 서로 다른 아이디어가 많았습니다 / 하지만 그녀가 빨리 골랐습니다 / 가장 좋은 것을
+6|그 결과, 우리는 프로젝트를 제때 끝내고 좋은 성적을 받았습니다.|As a result, / we finished the project on time / and got a good grade.|그 결과 / 우리는 프로젝트를 제때 끝냈습니다 / 그리고 좋은 성적을 받았습니다
+K|make quick decisions|빠르게 결정을 내리다
+K|waste time|시간을 낭비하다
+K|on time|제때
+# q42|직장 생활|리더의 성공에 가장 중요한 것 ③ 인내심|긍정적 사례
+Q|Which of the following is the most important for a business leader's success? Why?|다음 중 비즈니스 리더의 성공에 가장 중요한 것은 무엇인가요? 그 이유는 무엇인가요?
+O|Responsibility|책임감
+O|Decisiveness|결단력
+O|Patience|인내심
+I|인내심|사업 성공에는 오랜 시간이 걸려 인내심 있는 리더는 문제가 있어도 쉽게 포기하지 않음|작년에 삼촌이 작은 카페를 열었는데 처음엔 손님이 적었지만 계속 노력해 메뉴를 개선해 인기를 얻고 단골이 많아짐
+1|저는 인내심이 비즈니스 리더의 성공에 가장 중요하다고 생각합니다.|I think / patience is the most important / for a business leader's success.|저는 생각합니다 / 인내심이 가장 중요하다고 / 비즈니스 리더의 성공에
+2|왜냐하면 사업의 성공에는 오랜 시간이 걸리기 때문입니다.|That's because / business success / takes a long time.|왜냐하면 ~이기 때문입니다 / 사업의 성공은 / 오랜 시간이 걸립니다
+3|그래서 인내심 있는 리더는 문제가 있어도 쉽게 포기하지 않습니다.|So, / a patient leader / doesn't give up easily / when there are problems.|그래서 / 인내심 있는 리더는 / 쉽게 포기하지 않습니다 / 문제가 있을 때
+4|작년에 제 삼촌은 작은 카페를 열었습니다.|Last year, / my uncle opened / a small cafe.|작년에 / 제 삼촌은 열었습니다 / 작은 카페를
+5|처음에는 손님이 많지 않았습니다. 하지만 삼촌은 계속 노력하며 메뉴를 개선했습니다.|At first, / there were not many customers. / But he kept trying / and improved the menu.|처음에는 / 손님이 많지 않았습니다 / 하지만 그는 계속 노력했습니다 / 그리고 메뉴를 개선했습니다
+6|그 결과, 카페는 인기를 얻었고 지금은 단골손님이 많습니다.|As a result, / the cafe became popular, / and now it has many regular customers.|그 결과 / 카페는 인기를 얻었습니다 / 그리고 지금은 단골손님이 많습니다
+K|give up|포기하다
+K|kept trying|계속 노력했다
+K|regular customers|단골손님
