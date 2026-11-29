@@ -464,3 +464,15 @@ I|직장 교육 참여|실제로 필요한 기술을 배워 바로 쓸 수 있�
 K|participate in training|교육에 참여하다
 K|right away|바로
 K|work part-time|아르바이트를 하다
+# q39|여가 생활|새 친구를 사귈 때 가장 도움이 되는 자질|긍정적 사례
+Q|What is the most helpful quality to have when trying to make new friends? Why?|새 친구를 사귀려고 할 때 가장 도움이 되는 자질은 무엇인가요? 그 이유는 무엇인가요?
+I|유머 감각|재미있는 사람은 다른 사람을 편하게 해 줘 대화를 시작하기 쉬움|대학 입학 때 아는 사람이 없었는데 한 동기가 점심시간에 농담을 해 모두 웃고 이야기를 나눴고, 그 동기와 빨리 친해져 지금도 자주 만남
+1|저는 새 친구를 사귀려고 할 때 유머 감각이 가장 도움이 되는 자질이라고 생각합니다.|I think / a sense of humor / is the most helpful quality / when trying to make new friends.|저는 생각합니다 / 유머 감각이 / 가장 도움이 되는 자질이라고 / 새 친구를 사귀려고 할 때
+2|왜냐하면 재미있는 사람들은 다른 사람들을 편하게 해 주기 때문입니다.|That's because / funny people / make others feel comfortable.|왜냐하면 ~이기 때문입니다 / 재미있는 사람들은 / 다른 사람들을 편하게 해 줍니다
+3|그래서 그들과는 대화를 시작하기가 더 쉽습니다.|So, / it is easier / to start a conversation / with them.|그래서 / 더 쉽습니다 / 대화를 시작하는 것이 / 그들과
+4|대학에 입학했을 때 저는 우리 과에 아는 사람이 아무도 없었습니다.|When I entered university, / I didn't know anyone / in my class.|대학에 입학했을 때 / 저는 아무도 몰랐습니다 / 우리 과에서
+5|한 동기가 점심시간에 웃긴 농담을 했습니다. 그래서 우리 모두 웃고 이야기를 많이 나눴습니다.|One classmate / told funny jokes / during lunch. / So, we all laughed / and talked a lot.|한 동기가 / 웃긴 농담을 했습니다 / 점심시간에 / 그래서 우리 모두 웃었습니다 / 그리고 이야기를 많이 나눴습니다
+6|그 결과, 그와 저는 금방 친한 친구가 되었고, 지금도 자주 만납니다.|As a result, / he and I became close friends / quickly, / and we still meet often.|그 결과 / 그와 저는 친한 친구가 되었습니다 / 금방 / 그리고 우리는 지금도 자주 만납니다
+K|a sense of humor|유머 감각
+K|make others feel comfortable|다른 사람들을 편하게 해 주다
+K|start a conversation|대화를 시작하다
