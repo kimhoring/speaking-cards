@@ -23,7 +23,7 @@ K|right after graduation|졸업 직후
 # 3|인터넷과 기술|자녀의 소셜 미디어 사용 제한|부정적 사례
 Q|Do you agree or disagree that parents should limit how much time their children spend on social media?|부모가 자녀의 소셜 미디어 사용 시간을 제한해야 한다는 의견에 동의하나요, 반대하나요?
 1|저는 부모가 자녀의 소셜 미디어 사용 시간을 제한해야 한다는 데 동의합니다.|I agree / that parents should limit / how much time their children spend / on social media.|저는 동의합니다 / 부모가 제한해야 한다는 데 / 자녀가 얼마나 많은 시간을 쓰는지를 / 소셜 미디어에
-2|왜냐하면 소셜 미디어를 너무 많이 쓰면 아이들이 공부에 집중할 수 없기 때문입니다.|That's because / children can't focus on their studies / if they use social media too much.|왜냐하면 ~이기 때문입니다 / 아이들이 공부에 집중할 수 없습니다 / 소셜 미디어를 너무 많이 쓰면
+2|왜냐하면 소셜 미디어에 너무 많은 시간을 쓰면 공부에 집중하기 어렵기 때문입니다.|That's because / spending too much time on social media / makes it hard for them / to focus on their studies.|왜냐하면 ~이기 때문입니다 / 소셜 미디어에 너무 많은 시간을 쓰는 것은 / 그들이 ~하기 어렵게 만듭니다 / 공부에 집중하는 것을
 3|그래서 시간 제한을 두면 좋은 공부 습관을 기르는 데 도움이 됩니다.|So, / setting a time limit / helps them / build good study habits.|그래서 / 시간 제한을 두는 것은 / 그들을 돕습니다 / 좋은 공부 습관을 기르도록
 4|작년에 제 남동생은 아무런 시간 제한 없이 소셜 미디어를 사용했습니다.|Last year, / my younger brother used social media / without any time limits.|작년에 / 제 남동생은 소셜 미디어를 사용했습니다 / 아무런 시간 제한 없이
 5|그는 밤늦게까지 짧은 영상을 봤습니다. 그래서 수업 시간에 항상 피곤했습니다.|He watched short videos / late at night. / So, he was always tired / in class.|그는 짧은 영상을 봤습니다 / 밤늦게 / 그래서 항상 피곤했습니다 / 수업 시간에
